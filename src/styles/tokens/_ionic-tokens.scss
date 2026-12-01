@@ -1,27 +1,119 @@
+// =============================================================================
+// Design tokens - ui-kit_CPM_001
+// -----------------------------------------------------------------------------
+// Sumber kebenaran tunggal untuk token CSS runtime. `tokens.json` di folder ini
+// memuat nilai yang sama persis (dipakai untuk tooling/Figma sync).
+//
+// Nilai palet dan angka diserap dari Odoo 18 (primary_variables.scss +
+// bootstrap_overridden.scss). File SCSS Odoo-nya TIDAK disalin ke repo ini,
+// hanya disimpan lokal di references/odoo18 (di-ignore oleh git, LGPL-3.0).
+// =============================================================================
+
 :root {
-    --ion-color-primary: #055a9b;
-    --ion-color-primary-rgb: 5, 90, 155;
+    /* ---------------------------------------------------------------------
+     * Brand & palette (Odoo 18)
+     * ------------------------------------------------------------------ */
+    --app-color-brand-odoo: #71639e;        // $o-community-color / $o-brand-primary
+    --app-color-brand-enterprise: #714b67;  // $o-enterprise-color
+    --app-color-action: #017e84;            // $o-enterprise-action-color
+    --app-color-brand-accent: #85c145;      // brand kedua lama, disimpan sebagai cadangan
+    --app-color-navbar-bg: var(--app-color-brand-odoo);
+    --app-color-navbar-text: #ffffff;
+
+    /* ---------------------------------------------------------------------
+     * Gray scale ($o-gray-100 ... $o-gray-900)
+     * ------------------------------------------------------------------ */
+    --app-gray-100: #f8f9fa;
+    --app-gray-200: #e9ecef;
+    --app-gray-300: #dee2e6;
+    --app-gray-400: #ced4da;
+    --app-gray-500: #adb5bd;
+    --app-gray-600: #6c757d;
+    --app-gray-700: #495057;
+    --app-gray-800: #343a40;
+    --app-gray-900: #212529;
+
+    /* ---------------------------------------------------------------------
+     * Ionic semantic colors
+     * shade = -12% (ke arah hitam), tint = +10% (ke arah putih), rumus Ionic
+     * ------------------------------------------------------------------ */
+    --ion-color-primary: #71639e;
+    --ion-color-primary-rgb: 113, 99, 158;
     --ion-color-primary-contrast: #ffffff;
     --ion-color-primary-contrast-rgb: 255, 255, 255;
-    --ion-color-primary-shade: #044f88;
-    --ion-color-primary-tint: #1e6aa5;
+    --ion-color-primary-shade: #63578b;
+    --ion-color-primary-tint: #7f73a8;
 
-    --ion-color-secondary: #EAF2F5;
-    --ion-color-secondary-rgb: 133, 193, 69;
-    --ion-color-secondary-contrast: #ffffff;
-    --ion-color-secondary-contrast-rgb: 255, 255, 255;
-    --ion-color-secondary-shade: #cadce2;
-    --ion-color-secondary-tint: #f0f3f5;
+    --ion-color-secondary: #eaf2f5;
+    --ion-color-secondary-rgb: 234, 242, 245;
+    --ion-color-secondary-contrast: #212529;
+    --ion-color-secondary-contrast-rgb: 33, 37, 41;
+    --ion-color-secondary-shade: #ced5d8;
+    --ion-color-secondary-tint: #ecf3f6;
 
+    --ion-color-success: #28a745;
+    --ion-color-success-rgb: 40, 167, 69;
+    --ion-color-success-contrast: #ffffff;
+    --ion-color-success-contrast-rgb: 255, 255, 255;
+    --ion-color-success-shade: #23933d;
+    --ion-color-success-tint: #3eb058;
+
+    --ion-color-info: #17a2b8;
+    --ion-color-info-rgb: 23, 162, 184;
+    --ion-color-info-contrast: #ffffff;
+    --ion-color-info-contrast-rgb: 255, 255, 255;
+    --ion-color-info-shade: #148ea2;
+    --ion-color-info-tint: #2eabbf;
+
+    --ion-color-warning: #ffac00;
+    --ion-color-warning-rgb: 255, 172, 0;
+    --ion-color-warning-contrast: #212529;
+    --ion-color-warning-contrast-rgb: 33, 37, 41;
+    --ion-color-warning-shade: #e09700;
+    --ion-color-warning-tint: #ffb41a;
+
+    --ion-color-danger: #dc3545;
+    --ion-color-danger-rgb: 220, 53, 69;
+    --ion-color-danger-contrast: #ffffff;
+    --ion-color-danger-contrast-rgb: 255, 255, 255;
+    --ion-color-danger-shade: #c22f3d;
+    --ion-color-danger-tint: #e04958;
+
+    --ion-color-medium: #adb5bd;
+    --ion-color-medium-rgb: 173, 181, 189;
+    --ion-color-medium-contrast: #212529;
+    --ion-color-medium-contrast-rgb: 33, 37, 41;
+    --ion-color-medium-shade: #989fa6;
+    --ion-color-medium-tint: #b5bcc4;
+
+    /* ---------------------------------------------------------------------
+     * Text, surface, dan warna fungsional
+     * ------------------------------------------------------------------ */
     --ion-text-color: #43493b;
     --ion-text-color-rgb: 67, 73, 59;
     --app-text-secondary: #5a6350;
+    --app-color-muted: rgba(73, 80, 87, 0.76); // rgba($o-gray-700, $o-opacity-muted)
+    --app-color-favorite: #f3cc00;             // $o-main-favorite-color
+    --app-color-code: #d2317b;                 // $o-main-code-color
 
     --ion-background-color: #ffffff;
     --ion-background-color-rgb: 255, 255, 255;
     --app-color-card: #eaf2f5;
     --app-color-input: #ebf2f5;
 
+    /* Warna teks semantic ($o-theme-text-colors) - untuk badge/label */
+    --app-color-text-success: #008818;
+    --app-color-text-info: #0180a5;
+    --app-color-text-warning: #9a6b01;
+    --app-color-text-danger: #d23f3a;
+    --app-color-text-action: var(--app-color-action);
+
+    /* State aktif/terpilih ($o-component-active-*) */
+    --app-component-active-bg: #c6e0e2;      // mix($o-action, $o-gray-100, 20%)
+    --app-component-active-border: var(--app-color-action);
+    --app-component-active-color: var(--app-gray-900);
+
+    /* Badge */
     --app-badge-date-bg: #c9e6f0;
     --app-badge-info-bg: #cce2f0;
     --app-badge-warning-bg: #ece1d3;
@@ -32,9 +124,25 @@
     --app-badge-warning-text: #a56e43;
     --app-badge-alert-text: #a22d48;
 
-    --ion-font-family: "Google Sans Text", "Google Sans", "Plus Jakarta Sans", -apple-system, Roboto, "Helvetica Neue", sans-serif;
-    --app-font-mono: "JetBrains Mono", Menlo, Consolas, monospace;
+    /* ---------------------------------------------------------------------
+     * Typography
+     * Base = Inter 14px (data-dense, acuan $o-font-size-base Odoo)
+     * ------------------------------------------------------------------ */
+    --ion-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Ubuntu, "Noto Sans", Arial, sans-serif, "Apple Color Emoji",
+        "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --app-font-family-headings: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, "Helvetica Neue", Ubuntu, "Noto Sans", Arial, sans-serif;
+    --app-font-mono: "JetBrains Mono", SFMono-Regular, Menlo, Monaco, Consolas,
+        "Liberation Mono", "Courier New", monospace;
 
+    /* Skala Odoo */
+    --app-font-size-base: 14px;        // $o-font-size-base
+    --app-font-size-base-touch: 16px;  // $o-font-size-base-touch
+    --app-font-size-base-small: 13px;  // $o-font-size-base-small
+    --app-font-size-base-smaller: 12px; // $o-font-size-base-smaller
+
+    /* Skala UI kit */
     --app-font-size-xs: 12px;
     --app-font-size-sm: 14px;
     --app-font-size-md: 16px;
@@ -44,19 +152,25 @@
     --app-font-size-3xl: 30px;
     --app-font-size-4xl: 40px;
 
+    --app-font-weight-light: 300;
     --app-font-weight-regular: 400;
     --app-font-weight-medium: 500;
     --app-font-weight-semibold: 600;
     --app-font-weight-bold: 700;
 
+    --app-line-height-sm: 1.25;      // $o-line-height-sm
     --app-line-height-tight: 1.25;
-    --app-line-height-normal: 1.5;
+    --app-line-height-normal: 1.5;   // $o-line-height-base
     --app-line-height-relaxed: 1.75;
+    --app-line-height-lg: 2;         // $o-line-height-lg
 
     --app-letter-spacing-tight: -0.01em;
     --app-letter-spacing-normal: 0em;
     --app-letter-spacing-wide: 0.02em;
 
+    /* ---------------------------------------------------------------------
+     * Spacing & padding
+     * ------------------------------------------------------------------ */
     --app-space-0: 0px;
     --app-space-1: 4px;
     --app-space-2: 8px;
@@ -68,8 +182,10 @@
     --app-space-10: 40px;
     --app-space-12: 48px;
     --app-space-16: 64px;
+    --app-space-form-unit: 5px;   // $o-form-spacing-unit
+    --app-grid-gutter: 32px;      // $o-horizontal-padding * 2
 
-    --ion-padding: 16px;
+    --ion-padding: 16px;          // $o-horizontal-padding
     --ion-margin: 16px;
 
     --app-padding-page: 16px;
@@ -78,27 +194,81 @@
     --app-padding-button: 12px;
     --app-padding-badge: 4px;
 
+    /* Padding kontrol rapat gaya Odoo */
+    --app-padding-field-y: 2px;    // $o-input-padding-y
+    --app-padding-field-x: 4px;    // $o-input-padding-x
+    --app-padding-control-sm: 3px 8px;   // $input-btn-padding-* -sm
+    --app-padding-control-md: 5px 10px;  // $input-btn-padding-*
+    --app-padding-control-lg: 6px 12px;  // $input-btn-padding-* -lg
+    --app-table-cell-padding-y: 12px;    // 0.75rem
+    --app-table-cell-padding-x: 12px;
+    --app-table-cell-padding-y-sm: 8px;  // $o-table-cell-padding-y-sm .5rem
+    --app-table-cell-padding-x-sm: 5px;  // $o-table-cell-padding-x-sm .3rem
+
+    /* ---------------------------------------------------------------------
+     * Radius
+     * Default = 4px ($o-border-radius). Nilai 6px Odoo tidak diadopsi karena
+     * skala kit sudah punya langkah 4 (sm) dan 8 (md).
+     * ------------------------------------------------------------------ */
     --app-radius-none: 0px;
-    --app-radius-sm: 4px;
+    --app-radius-xs: 3px;    // $o-border-radius-sm
+    --app-radius-sm: 4px;    // $o-border-radius
+    --app-radius-default: 4px;
     --app-radius-md: 8px;
     --app-radius-lg: 12px;
     --app-radius-xl: 16px;
     --app-radius-full: 9999px;
 
-    --ion-border-radius: var(--app-radius-md);
+    --ion-border-radius: var(--app-radius-default);
 
+    /* Ukuran shell/modal (Odoo) */
+    --app-modal-width-md: 650px;   // $o-modal-md
+    --app-modal-width-lg: 980px;   // $o-modal-lg
+    --app-caret-width: 4px;        // $caret-width
+    --app-badge-min-width: 3ch;    // $o-badge-min-width
+
+    /* ---------------------------------------------------------------------
+     * Border
+     * ------------------------------------------------------------------ */
     --app-border-width-none: 0px;
     --app-border-width-thin: 1px;
     --app-border-width-medium: 2px;
     --app-border-width-thick: 4px;
 
-    --app-border-color-default: #d5dde0;
+    --app-border-color-default: #dee2e6;  // $border-color = $o-gray-300
     --app-border-color-focus: var(--ion-color-primary);
 
-    --app-shadow-sm: 0px 1px 2px 0px #0000001a;
-    --app-shadow-md: 0px 4px 8px -1px #0000001f;
-    --app-shadow-lg: 0px 12px 24px -4px #00000026;
+    /* ---------------------------------------------------------------------
+     * Shadow - tint #303030 ($o-shadow-color), bukan hitam murni
+     * ------------------------------------------------------------------ */
+    --app-shadow-color: #303030;
+    --app-shadow-sm: 0px 1px 2px 0px #3030301a;
+    --app-shadow-md: 0px 4px 8px -1px #3030301f;
+    --app-shadow-lg: 0px 12px 24px -4px #30303026;
 
+    /* ---------------------------------------------------------------------
+     * Opacity ($o-opacities)
+     * ------------------------------------------------------------------ */
+    --app-opacity-0: 0;
+    --app-opacity-25: 0.25;
+    --app-opacity-50: 0.5;
+    --app-opacity-75: 0.75;
+    --app-opacity-100: 1;
+    --app-opacity-disabled: 0.5;  // $o-opacity-disabled
+    --app-opacity-muted: 0.76;    // $o-opacity-muted
+
+    /* ---------------------------------------------------------------------
+     * Control height & shell (Odoo)
+     * ------------------------------------------------------------------ */
+    --app-control-height-sm: 32px;
+    --app-control-height-md: 44px;   // $o-statbutton-height
+    --app-control-height-lg: 52px;
+    --app-shell-statusbar-height: 33px;  // $o-statusbar-height
+    --app-shell-tabs-height: 40px;       // $o-base-settings-mobile-tabs-height
+
+    /* ---------------------------------------------------------------------
+     * Motion
+     * ------------------------------------------------------------------ */
     --app-duration-fast: 100ms;
     --app-duration-normal: 200ms;
     --app-duration-slow: 350ms;
@@ -107,6 +277,9 @@
     --app-easing-enter: cubic-bezier(0, 0, 0, 1);
     --app-easing-exit: cubic-bezier(0.3, 0, 1, 1);
 
+    /* ---------------------------------------------------------------------
+     * Z-index
+     * ------------------------------------------------------------------ */
     --app-z-base: 0;
     --app-z-dropdown: 1000;
     --app-z-sticky: 1100;
@@ -115,15 +288,16 @@
     --app-z-toast: 1400;
     --app-z-tooltip: 1500;
 
+    /* ---------------------------------------------------------------------
+     * Breakpoints ($o-extra-grid-breakpoints)
+     * ------------------------------------------------------------------ */
     --app-breakpoint-xs: 0px;
+    --app-breakpoint-vsm: 475px;
     --app-breakpoint-sm: 576px;
     --app-breakpoint-md: 768px;
     --app-breakpoint-lg: 992px;
     --app-breakpoint-xl: 1200px;
-
-    --app-font-weight-light: 300;
-    --app-font-weight-regular: 400;
-    --app-font-weight-medium: 500;
-    --app-font-weight-semibold: 600;
-    --app-font-weight-bold: 700;
+    --app-breakpoint-xxl: 1534px;
 }
+
+

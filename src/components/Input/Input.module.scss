@@ -1,6 +1,6 @@
 
 .input {
-    --border-radius: var(--app-radius-md);
+    --border-radius: var(--app-radius-default);
     --border-width: var(--app-border-width-thin);
     --padding-start: var(--app-padding-input);
     --padding-end: var(--app-padding-input);
@@ -18,7 +18,7 @@
     --highlight-color-focused: var(--app-border-color-focus);
 
     --placeholder-color: var(--app-text-secondary);
-    --placeholder-opacity: 0.7;
+    --placeholder-opacity: var(--app-opacity-muted);
 
     transition:
         border-color var(--app-duration-normal) var(--app-easing-standard),
@@ -56,22 +56,22 @@
 }
 
 .sm {
-    --min-height: 36px;
+    --min-height: var(--app-control-height-sm);
     font-size: var(--app-font-size-xs);
 }
 
 .md {
-    --min-height: 44px;
+    --min-height: var(--app-control-height-md);
     font-size: var(--app-font-size-sm);
 }
 
 .lg {
-    --min-height: 52px;
+    --min-height: var(--app-control-height-lg);
     font-size: var(--app-font-size-md);
 }
 
 .input.input-disabled {
-    opacity: 0.6;
+    opacity: var(--app-opacity-disabled);
     --background: var(--ion-color-secondary);
     cursor: not-allowed;
 }

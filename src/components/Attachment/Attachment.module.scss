@@ -6,7 +6,7 @@
     gap: 6px;
 
     width: 100%;
-    min-height: 44px;
+    min-height: var(--app-control-height-md);
     padding: 10px 16px;
 
     background: var(--app-color-input);
@@ -67,7 +67,7 @@
 }
 
 .disabled {
-    opacity: 0.5;
+    opacity: var(--app-opacity-disabled);
     cursor: not-allowed;
     pointer-events: none;
 }

@@ -1,6 +1,6 @@
 
 .datePicker {
-  --border-radius: var(--app-radius-md);
+  --border-radius: var(--app-radius-default);
   --border-width: var(--app-border-width-thin);
   --border-color: var(--app-border-color-default);
   --background: var(--app-color-input);
@@ -25,17 +25,17 @@
 
 .sm {
   font-size: var(--app-font-size-xs);
-  min-height: 36px;
+  min-height: var(--app-control-height-sm);
 }
 
 .md {
   font-size: var(--app-font-size-sm);
-  min-height: 44px;
+  min-height: var(--app-control-height-md);
 }
 
 .lg {
   font-size: var(--app-font-size-md);
-  min-height: 52px;
+  min-height: var(--app-control-height-lg);
 }
 
 .calendarIcon {

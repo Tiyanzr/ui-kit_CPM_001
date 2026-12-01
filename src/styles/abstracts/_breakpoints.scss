@@ -1,9 +1,13 @@
+// Breakpoints - sumber nilai: $o-extra-grid-breakpoints (Odoo 18)
+// Runtime: --app-breakpoint-vsm / -xxl di _ionic-tokens.scss
 $breakpoints: (
-  xs: 0px,  
+  xs: 0px,
+  vsm: 475px,
   sm: 576px,
   md: 768px,
   lg: 992px,
   xl: 1200px,
+  xxl: 1534px,
 );
 
 @mixin up($name) {

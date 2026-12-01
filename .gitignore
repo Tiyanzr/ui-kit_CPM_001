@@ -25,3 +25,6 @@ dist-ssr
 
 *storybook.log
 storybook-static
+
+# Referensi pihak ketiga (Odoo 18 SCSS berlisensi LGPL-3.0) - hanya untuk bacaan lokal
+references/

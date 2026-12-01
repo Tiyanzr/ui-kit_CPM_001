@@ -1,6 +1,6 @@
 
 .textarea {
-    --border-radius: var(--app-radius-md);
+    --border-radius: var(--app-radius-default);
     --border-width: var(--app-border-width-thin);
     --border-color: var(--app-border-color-default);
 
@@ -13,7 +13,7 @@
     --padding-bottom: var(--app-padding-input);
 
     --placeholder-color: var(--app-text-secondary);
-    --placeholder-opacity: 0.7;
+    --placeholder-opacity: var(--app-opacity-muted);
 
     font-family: var(--ion-font-family);
     font-weight: var(--app-font-weight-regular);
