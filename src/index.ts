@@ -33,3 +33,9 @@ export { Attachment } from './components/Attachment';
 export type { AttachmentProps } from './components/Attachment';
 export { DatePicker } from './components/DatePicker';
 export type { DatePickerProps } from './components/DatePicker';
+export { TaskList, TaskListItem } from './components/TaskList';
+export type {
+    TaskListProps,
+    TaskListItemData,
+    TaskListItemProps,
+} from './components/TaskList';
