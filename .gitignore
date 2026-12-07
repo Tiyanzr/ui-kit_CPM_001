@@ -28,3 +28,6 @@ storybook-static
 
 # Referensi pihak ketiga (Odoo 18 SCSS berlisensi LGPL-3.0) - hanya untuk bacaan lokal
 references/
+
+# Script debug lokal (Playwright + hardcode path Chromium), bukan bagian library
+check-tasklist.mjs
